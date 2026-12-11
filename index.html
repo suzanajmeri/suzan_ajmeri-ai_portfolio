@@ -1,0 +1,526 @@
+
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Suzan Ajmeri - Python Developer and AI/ML Developer Portfolio">
+  <meta name="theme-color" content="#f5f7ff">
+  <title>Suzan Ajmeri | AI/ML Developer</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="icon" type="image/x-icon" href="favicon.ico">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="loading">
+
+  <!-- 3D LOADING SCREEN -->
+  <div id="preloader" role="status" aria-label="Loading portfolio">
+    <div class="loader-scene">
+      <div class="loader-orbit orbit-one"></div>
+      <div class="loader-orbit orbit-two"></div>
+      <div class="loader-orbit orbit-three"></div>
+
+      <div class="loader-cube-wrap">
+        <div class="loader-cube">
+          <div class="cube-face cube-front">S</div>
+          <div class="cube-face cube-back">S</div>
+          <div class="cube-face cube-right"><i class="fa-solid fa-code"></i></div>
+          <div class="cube-face cube-left"><i class="fa-solid fa-brain"></i></div>
+          <div class="cube-face cube-top"><i class="fa-solid fa-bolt"></i></div>
+          <div class="cube-face cube-bottom"><i class="fa-solid fa-laptop-code"></i></div>
+        </div>
+      </div>
+      <div class="loader-shadow"></div>
+    </div>
+
+    <div class="loader-brand">
+      <span class="loader-name">SUZAN <span>AJMERI</span></span>
+      <p>Building intelligent digital experiences</p>
+    </div>
+
+    <div class="loader-progress-area">
+      <div class="loader-progress-track">
+        <div id="loader-progress"></div>
+      </div>
+      <div class="loader-progress-info">
+        <span id="loader-status">Initializing portfolio</span>
+        <span id="loader-percent">0%</span>
+      </div>
+    </div>
+
+    <div class="loader-dots" aria-hidden="true">
+      <span></span><span></span><span></span>
+    </div>
+  </div>
+
+  <!-- BACKGROUND -->
+  <div class="background-effects" aria-hidden="true">
+    <div class="bg-orb orb-a"></div>
+    <div class="bg-orb orb-b"></div>
+    <div class="bg-orb orb-c"></div>
+    <div class="bg-grid"></div>
+  </div>
+
+  <!-- HEADER -->
+  <header id="site-header">
+    <nav class="navbar container">
+      <a href="#home" class="logo">
+        <span class="logo-mark">S</span>
+        <span>Suzan<span class="logo-highlight">.</span></span>
+      </a>
+
+      <button class="menu-toggle" id="menu-toggle" aria-label="Open navigation">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+
+      <div class="nav-links" id="nav-links">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#terminal" class="nav-link">Terminal</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#journey" class="nav-link">Journey</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </div>
+
+      <button class="theme-toggle" id="theme-toggle" aria-label="Switch to dark theme">
+        <i class="fa-solid fa-moon" id="theme-icon"></i>
+      </button>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- HERO -->
+    <section class="hero section" id="home">
+      <div class="container hero-grid">
+
+        <div class="hero-content reveal">
+          <div class="availability">
+            <span class="availability-dot"></span>
+            Open to opportunities
+          </div>
+
+          <p class="eyebrow">HELLO, I'M</p>
+          <h1>Suzan <span class="gradient-text">Ajmeri</span></h1>
+
+          <h2 class="hero-role">
+            <span id="typed-role">AI/ML Developer</span><span class="typing-cursor">|</span>
+          </h2>
+
+          <p class="hero-description">
+            Turning Python, Data &amp; AI into Practical Applications.
+            I build intelligent applications that solve real-world problems.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">
+              Explore Projects <i class="fa-solid fa-arrow-right"></i>
+            </a>
+            <a href="assets/resume/Suzan_Ajmeri_Resume.pdf" class="btn btn-outline" target="_blank" rel="noopener">
+              <i class="fa-solid fa-download"></i> Download Resume
+            </a>
+          </div>
+
+          <div class="social-links">
+            <a href="https://github.com/suzanajmeri" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+            <a href="https://linkedin.com/in/suzanajmeri" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+            <a href="mailto:suzanajmeri986@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal">
+          <div class="hero-glow"></div>
+
+          <div class="profile-card">
+            <div class="profile-card-top">
+              <span class="window-dot red"></span>
+              <span class="window-dot yellow"></span>
+              <span class="window-dot green"></span>
+              <span class="profile-card-label">developer.profile</span>
+            </div>
+
+            <div class="profile-avatar">S</div>
+            <h3>Suzan Ajmeri</h3>
+            <p class="profile-subtitle">Python • AI/ML • Backend</p>
+            <div class="profile-divider"></div>
+
+            <div class="profile-info">
+              <span><i class="fa-solid fa-location-dot"></i> Anand, Gujarat</span>
+              <span class="profile-status">Available</span>
+            </div>
+
+            <div class="profile-code">
+              <span class="code-purple">class</span> Developer:<br>
+              &nbsp;&nbsp;skills = [<span class="code-green">"Python"</span>, <span class="code-green">"AI"</span>]<br>
+              &nbsp;&nbsp;focus = <span class="code-green">"Building solutions"</span>
+            </div>
+          </div>
+
+          <div class="floating-chip chip-python"><i class="fa-brands fa-python"></i> Python</div>
+          <div class="floating-chip chip-ai"><i class="fa-solid fa-brain"></i> AI / ML</div>
+          <div class="floating-chip chip-api"><i class="fa-solid fa-code"></i> APIs</div>
+        </div>
+      </div>
+
+      <a href="#about" class="scroll-indicator">
+        <span>Scroll to explore</span>
+        <i class="fa-solid fa-arrow-down"></i>
+      </a>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="eyebrow">GET TO KNOW ME</p>
+          <h2>About <span class="gradient-text">Me</span></h2>
+          <p>A curious developer focused on building practical technology.</p>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-card glass-card reveal">
+            <div class="about-icon"><i class="fa-solid fa-user-astronaut"></i></div>
+            <h3>My Introduction</h3>
+            <p>
+              I am a BCA (Honours) student with hands-on exposure to Python,
+              Machine Learning, NLP and backend development. I enjoy transforming
+              ideas into useful software applications and continuously improving
+              my engineering skills.
+            </p>
+            <p>
+              My project experience includes text classification, AI-powered
+              career guidance and automated invoice auditing.
+            </p>
+          </div>
+
+          <div class="about-stats">
+            <div class="stat-card glass-card reveal"><strong>3+</strong><span>Practical Projects</span></div>
+            <div class="stat-card glass-card reveal"><strong>Python</strong><span>Primary Language</span></div>
+            <div class="stat-card glass-card reveal"><strong>AI/ML</strong><span>Area of Interest</span></div>
+            <div class="stat-card glass-card reveal"><strong>BCA</strong><span>Honours Student</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section class="section section-soft" id="skills">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="eyebrow">MY TECHNICAL TOOLKIT</p>
+          <h2>Skills &amp; <span class="gradient-text">Expertise</span></h2>
+          <p>Technologies and concepts I have worked with.</p>
+        </div>
+
+        <div class="skills-layout">
+          <div class="skills-grid">
+
+            <article class="skill-card glass-card reveal">
+              <div class="skill-icon"><i class="fa-brands fa-python"></i></div>
+              <h3>Programming</h3>
+              <p>Python, JavaScript, SQL</p>
+              <div class="skill-tags"><span>OOP</span><span>Problem Solving</span></div>
+            </article>
+
+            <article class="skill-card glass-card reveal">
+              <div class="skill-icon"><i class="fa-solid fa-globe"></i></div>
+              <h3>Web Development</h3>
+              <p>HTML, CSS, JavaScript</p>
+              <div class="skill-tags"><span>Responsive UI</span><span>Frontend</span></div>
+            </article>
+
+            <article class="skill-card glass-card reveal">
+              <div class="skill-icon"><i class="fa-solid fa-brain"></i></div>
+              <h3>AI &amp; Machine Learning</h3>
+              <p>Scikit-learn, NLP, Text Classification</p>
+              <div class="skill-tags"><span>TF-IDF</span><span>Feature Engineering</span></div>
+            </article>
+
+            <article class="skill-card glass-card reveal">
+              <div class="skill-icon"><i class="fa-solid fa-server"></i></div>
+              <h3>Backend &amp; APIs</h3>
+              <p>Flask, FastAPI, REST APIs</p>
+              <div class="skill-tags"><span>API Integration</span><span>Backend Logic</span></div>
+            </article>
+
+            <article class="skill-card glass-card reveal">
+              <div class="skill-icon"><i class="fa-solid fa-database"></i></div>
+              <h3>Data &amp; Databases</h3>
+              <p>Pandas, NumPy, SQLite, MySQL</p>
+              <div class="skill-tags"><span>Data Processing</span><span>SQL</span></div>
+            </article>
+
+            <article class="skill-card glass-card reveal">
+              <div class="skill-icon"><i class="fa-solid fa-screwdriver-wrench"></i></div>
+              <h3>Developer Tools</h3>
+              <p>Git, GitHub, VS Code, PyCharm</p>
+              <div class="skill-tags"><span>Version Control</span><span>Debugging</span></div>
+            </article>
+
+          </div>
+
+          <div class="radar-card glass-card reveal">
+            <h3>Skill Overview</h3>
+            <p class="muted">Illustrative self-assessment, not measured test scores.</p>
+            <canvas id="skillsRadar"></canvas>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TERMINAL -->
+    <section class="section" id="terminal">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="eyebrow">A DEVELOPER'S WORKSPACE</p>
+          <h2>Interactive <span class="gradient-text">Terminal</span></h2>
+          <p>Explore my portfolio using simple terminal commands.</p>
+        </div>
+
+        <div class="terminal-window reveal">
+          <div class="terminal-header">
+            <div class="terminal-dots"><span></span><span></span><span></span></div>
+            <span>suzan@portfolio: ~</span>
+            <button id="terminal-clear" aria-label="Clear terminal"><i class="fa-solid fa-eraser"></i></button>
+          </div>
+
+          <div class="terminal-body" id="terminal-output" aria-live="polite">
+            <p class="terminal-welcome">Welcome to Suzan's interactive portfolio terminal.</p>
+            <p>Type <span class="terminal-highlight">help</span> to see available commands.</p>
+          </div>
+
+          <form id="terminal-form" class="terminal-input-row">
+            <label for="terminal-input"><span>visitor@portfolio</span> <b>~</b> $</label>
+            <input id="terminal-input" type="text" autocomplete="off" placeholder="Type a command..." aria-label="Terminal command">
+            <button type="submit" aria-label="Run command"><i class="fa-solid fa-arrow-right"></i></button>
+          </form>
+
+          <div class="terminal-shortcuts">
+            <button type="button" data-command="help">help</button>
+            <button type="button" data-command="about">about</button>
+            <button type="button" data-command="skills">skills</button>
+            <button type="button" data-command="projects">projects</button>
+            <button type="button" data-command="contact">contact</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section class="section section-soft" id="projects">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="eyebrow">WHAT I'VE BUILT</p>
+          <h2>Featured <span class="gradient-text">Projects</span></h2>
+          <p>Practical applications developed using programming, AI and backend technologies.</p>
+        </div>
+
+        <div class="projects-grid">
+
+          <article class="project-card glass-card reveal">
+            <div class="project-visual project-visual-news">
+              <div class="project-visual-icon"><i class="fa-solid fa-newspaper"></i></div>
+              <span class="project-number">PROJECT 01</span>
+              <div class="visual-decoration">NLP / ML</div>
+            </div>
+            <div class="project-content">
+              <div class="project-category">MACHINE LEARNING • NLP</div>
+              <h3>Fake News Detection System</h3>
+              <p>
+                A machine learning application that analyses text and predicts
+                whether a news item is likely to be authentic or fake using
+                text preprocessing, TF-IDF and Logistic Regression.
+              </p>
+              <div class="project-tags"><span>Python</span><span>Scikit-learn</span><span>TF-IDF</span><span>Streamlit</span></div>
+              <div class="project-actions">
+                <a href="https://fake-news-detection-system-q1x1.onrender.com/" target="_blank" rel="noopener" class="project-link">Live Demo <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                <a href="https://github.com/suzanajmeri" target="_blank" rel="noopener" class="project-link secondary">GitHub <i class="fa-brands fa-github"></i></a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card glass-card reveal">
+            <div class="project-visual project-visual-techpilot">
+              <div class="project-visual-icon"><i class="fa-solid fa-compass"></i></div>
+              <span class="project-number">PROJECT 02</span>
+              <div class="visual-decoration">AI CAREER</div>
+            </div>
+            <div class="project-content">
+              <div class="project-category">AI • CAREER GUIDANCE</div>
+              <h3>AI Tech Career Copilot</h3>
+              <p>
+                A career guidance platform that recommends technology career
+                paths, learning roadmaps and skill development steps based on
+                a user's interests and skills.
+              </p>
+              <div class="project-tags"><span>Python</span><span>Flask</span><span>JavaScript</span><span>REST API</span></div>
+              <div class="project-actions">
+                <a href="https://techpilot-ai-vhm3.onrender.com" target="_blank" rel="noopener" class="project-link">Live Demo <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                <a href="https://github.com/suzanajmeri/TechPilot-AI" target="_blank" rel="noopener" class="project-link secondary">GitHub <i class="fa-brands fa-github"></i></a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card glass-card reveal">
+            <div class="project-visual project-visual-audit">
+              <div class="project-visual-icon"><i class="fa-solid fa-file-invoice-dollar"></i></div>
+              <span class="project-number">PROJECT 03</span>
+              <div class="visual-decoration">AP AUDIT</div>
+            </div>
+            <div class="project-content">
+              <div class="project-category">BACKEND • AUTOMATION</div>
+              <h3>AutoAudit-AI</h3>
+              <p>
+                An invoice auditing and compliance platform with invoice processing,
+                GSTIN validation, duplicate detection and audit record management.
+              </p>
+              <div class="project-tags"><span>Python</span><span>FastAPI</span><span>React</span><span>SQLite</span></div>
+              <div class="project-actions">
+                <a href="https://autoaudit-ai-frontend.onrender.com" target="_blank" rel="noopener" class="project-link">Live Demo <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                <a href="https://github.com/suzanajmeri/AutoAudit-AI" target="_blank" rel="noopener" class="project-link secondary">GitHub <i class="fa-brands fa-github"></i></a>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- JOURNEY -->
+    <section class="section" id="journey">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="eyebrow">MY BACKGROUND</p>
+          <h2>My <span class="gradient-text">Journey</span></h2>
+          <p>Education and practical experience shaping my development journey.</p>
+        </div>
+
+        <div class="timeline">
+
+          <article class="timeline-item reveal">
+            <div class="timeline-marker"><i class="fa-solid fa-briefcase"></i></div>
+            <div class="timeline-card glass-card">
+              <span class="timeline-date">28 Sep 2026 – 06 Nov 2026</span>
+              <h3>AI/ML Intern</h3>
+              <h4>Jinarth Infotech</h4>
+              <p>
+                Worked on AutoAudit-AI using Python and FastAPI, including invoice
+                processing, GST validation, duplicate detection, SQLite integration
+                and frontend/backend API integration.
+              </p>
+              <div class="project-tags"><span>Python</span><span>FastAPI</span><span>React</span><span>SQLite</span></div>
+            </div>
+          </article>
+
+          <article class="timeline-item reveal">
+            <div class="timeline-marker"><i class="fa-solid fa-graduation-cap"></i></div>
+            <div class="timeline-card glass-card">
+              <span class="timeline-date">Aug 2023 – May 2027</span>
+              <h3>BCA (Honours)</h3>
+              <h4>Shree P M Patel College of Computer Science &amp; Technology, Anand</h4>
+              <p>
+                Affiliated with Sardar Patel University. Focus areas include
+                programming, databases, software engineering and computer science fundamentals.
+              </p>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section section-soft" id="contact">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="eyebrow">LET'S CONNECT</p>
+          <h2>Get In <span class="gradient-text">Touch</span></h2>
+          <p>Have an opportunity or a project idea? Feel free to reach out.</p>
+        </div>
+
+        <div class="contact-grid">
+          <a class="contact-card glass-card reveal" href="mailto:suzanajmeri986@gmail.com">
+            <span class="contact-icon"><i class="fa-solid fa-envelope"></i></span>
+            <span><strong>Email</strong><small>suzanajmeri986@gmail.com</small></span>
+            <i class="fa-solid fa-arrow-up-right-from-square contact-arrow"></i>
+          </a>
+
+          <a class="contact-card glass-card reveal" href="https://linkedin.com/in/suzanajmeri" target="_blank" rel="noopener">
+            <span class="contact-icon"><i class="fa-brands fa-linkedin-in"></i></span>
+            <span><strong>LinkedIn</strong><small>Connect professionally</small></span>
+            <i class="fa-solid fa-arrow-up-right-from-square contact-arrow"></i>
+          </a>
+
+          <a class="contact-card glass-card reveal" href="https://github.com/suzanajmeri" target="_blank" rel="noopener">
+            <span class="contact-icon"><i class="fa-brands fa-github"></i></span>
+            <span><strong>GitHub</strong><small>Explore my repositories</small></span>
+            <i class="fa-solid fa-arrow-up-right-from-square contact-arrow"></i>
+          </a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <a href="#home" class="logo">
+        <span class="logo-mark">S</span>
+        <span>Suzan<span class="logo-highlight">.</span></span>
+      </a>
+      <p>Turning Python, Data &amp; AI into Practical Applications.</p>
+      <span>© <span id="current-year"></span> Suzan Ajmeri. All rights reserved.</span>
+    </div>
+  </footer>
+
+  <!-- PORTFOLIO ASSISTANT -->
+  <button id="assistant-button" class="assistant-button" aria-label="Open portfolio assistant">
+    <i class="fa-solid fa-robot"></i>
+    <span class="assistant-pulse"></span>
+  </button>
+
+  <section class="assistant-window" id="assistant-window" aria-label="Portfolio assistant">
+    <div class="assistant-header">
+      <div class="assistant-avatar"><i class="fa-solid fa-robot"></i></div>
+      <div class="assistant-heading-text">
+        <strong>Portfolio Assistant</strong>
+        <small><span class="availability-dot"></span> Ready to help</small>
+      </div>
+      <button id="assistant-close" aria-label="Close assistant"><i class="fa-solid fa-xmark"></i></button>
+    </div>
+
+    <div class="assistant-messages" id="assistant-messages" aria-live="polite">
+      <div class="chat-message assistant-message">
+        <div class="message-avatar"><i class="fa-solid fa-robot"></i></div>
+        <div class="message-bubble">
+          Hi! I'm Suzan's portfolio assistant. Ask me about her skills, projects,
+          education, internship or contact details.
+        </div>
+      </div>
+    </div>
+
+    <div class="assistant-suggestions">
+      <button type="button" data-question="Tell me about Suzan">About</button>
+      <button type="button" data-question="Explain the AutoAudit AI project">AutoAudit</button>
+      <button type="button" data-question="What are her technical skills?">Skills</button>
+    </div>
+
+    <form id="assistant-form" class="assistant-form">
+      <input id="assistant-input" type="text" placeholder="Ask me something..." autocomplete="off" aria-label="Ask portfolio assistant">
+      <button type="submit" aria-label="Send message"><i class="fa-solid fa-paper-plane"></i></button>
+    </form>
+  </section>
+
+  <button id="back-to-top" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></button>
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
